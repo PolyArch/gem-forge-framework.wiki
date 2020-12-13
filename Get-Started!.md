@@ -13,9 +13,9 @@ $ cd [this repo]
 # Set up some environment variables.
 $ source envs.sh
 # Build llvm.
-$ cd llvm && bash setup.sh
+$ cd llvm && bash setup.sh && cd ..
 # Build Gem Forge transformation and gem5, etc.
-bash setup.sh
+$ bash setup.sh
 ```
 
 # Matrix-Vector Multiply Example
