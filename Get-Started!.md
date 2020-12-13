@@ -85,7 +85,7 @@ USER gf
 
 Save this into `Dockerfile`. Then build the image and start the container:
 ```bash
-$ docker image build --build-arg USER_ID=$(id -u $USER) --build-arg GROUP_ID=$(id -g $USER) -t gemforge:0.1 .
+$ docker image build --network host --build-arg USER_ID=$(id -u $USER) --build-arg GROUP_ID=$(id -g $USER) -t gemforge:0.1 .
 $ docker run --network host --detach -i --mount type=bind,src=[this repo],dst=[mounted path] --name gemforge gemforge:0.1
 $ docker exec -it gemforge zsh
 ```
