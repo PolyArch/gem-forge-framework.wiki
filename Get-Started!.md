@@ -22,12 +22,12 @@ $ bash setup.sh
 There are some microbenchmarks in `transform/benchmark`. Here we use a matrix-vector multiply example to demonstrate the whole workflow. It is vectorized by AVX-512 and parallelized with OpenMP.
 It is located at `tranform/benchmark/GemForgeMicroSuite/omp_dense_mv_blk`. We also provide a make file in `example` that you can easily follow.
 
-Gem Forge takes a single LLVM bitcode as the input. Use this command to compile the program. Since Gem Forge was first designed to process LLVM IR trace, we call the bitcode `trace.bc`. But don't be confused by this name, this example does not require any trace information and is purely based on static inforation.
+Gem Forge takes a single LLVM bitcode as the input. Use this command to compile the program. Since Gem Forge was first designed to process LLVM IR trace, we call the bitcode `trace.bc`. But don't be confused by this name, this example does not require any trace information and is purely based on static information.
 ```bash
 $ cd example && make traced.bc
 ```
 
-Next we build two binaries: one for vanilla x86 and one with Stream ISA enabled:
+Next, we build two binaries: one for vanilla x86 and one with Stream ISA enabled:
 ```bash
 $ make valid.exe
 $ make stream.exe
