@@ -4,4 +4,4 @@ This repository contains two main components with their own use cases:
 
 * GemForge: Enables fast in-core accelerator design space exploration with both trace-based and execution-based simulation. [Read more about GemForge here.](https://github.com/PolyArch/gem-forge-framework/wiki/Gem-Forge-Framework)
 
-* Stream Specialization: Enables ISA extensions for specifying streams explicitly in conventional ISAs like X86.  Streams can be used for advanced prefetching and decentralized cache optimizations.  [Read more here.]
+* Stream Specialization: Enables ISA extensions for specifying streams explicitly in conventional ISAs like X86.  Streams can be used for advanced prefetching and decentralized cache optimizations.  [Read more here.](https://github.com/PolyArch/gem-forge-framework/wiki/Stream-Specialization)
