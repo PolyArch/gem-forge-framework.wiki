@@ -82,7 +82,7 @@ In the example, we can see that each stream is represented as a pseudo-reg, e.g.
 - Stream Step <br/>
 Streams are advanced by the `s_step` instruction. Notice that stepping on the root induction variable stream will also step all the dependent streams. This explicit stepping also enables data-dependent stream usage.
 
-### Instruction Formatting
+### Instruction Encoding
 
 So far we provide x86 implementation of stream instructions. They are defined in `llvm/llvm/lib/Target/X86/X86InstrSSP.td`. We implement multiple versions of the same instruction for different data types. Note that we use AVX-512 encoding for vectorized `stream_load` instructions.
 
