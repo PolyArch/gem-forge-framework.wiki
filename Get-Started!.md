@@ -49,7 +49,7 @@ That's it! You can verify the results in `valid/o8`, etc., and check that Stream
 # Docker
 You can also try this docker file:
 ```
-FROM ubuntu:20.10
+FROM ubuntu:20.04
 
 ARG USER_ID
 ARG GROUP_ID
