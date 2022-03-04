@@ -1,5 +1,5 @@
 # Prerequisites
-We tested this workflow on Ubuntu 20.10, and it should basically work on other platforms. You need these packages to compile the whole framework. You can also use the docker image we provided below.
+We tested this workflow on Ubuntu 20.04, and it should basically work on other platforms. You need these packages to compile the whole framework. You can also use the docker image we provided below.
 ```bash
 $ sudo apt install cmake build-essential autoconf libtool zlib1g zlib1g-dev python3 python-is-python3 python3-pip
 $ sudo pip install six
