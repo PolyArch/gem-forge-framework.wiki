@@ -13,7 +13,7 @@ $ cd [this repo]
 # Set up some environment variables.
 $ source envs.sh
 # Build llvm.
-$ cd llvm && bash setup.sh && cd ..
+$ cd llvm && bash ssp-setup.sh && cd ..
 # Build Gem Forge transformation and gem5, etc.
 $ bash setup.sh
 ```
