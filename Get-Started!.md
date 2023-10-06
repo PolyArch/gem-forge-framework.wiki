@@ -69,7 +69,7 @@ bash gapbs-nsc.sh
 ```
 
 # Docker
-You can also try this docker file:
+You can also try this docker file, or use this repo: [Gem Forge Docker](https://github.com/PolyArch/gem-forge-docker).
 ```
 FROM ubuntu:20.04
 
