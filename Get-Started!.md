@@ -68,6 +68,16 @@ cd driver
 bash gapbs-nsc.sh
 ```
 
+# Infinity Stream
+We also provide script to run the experiment for [Infinity Stream](https://dl.acm.org/doi/10.1145/3582016.3582032).
+
+```bash
+cd driver
+base ./RunningScripts/infinity-stream/gfm-pum.sh
+```
+
+This will simulate the stencil and Gaussian elimination using processing-use-memory (PUM). In the same folder there is another script `driver/RunningScripts/infinity-stream/gfm-nsc.sh` to run the same benchmarks with NSC as the baseline.
+
 # Docker
 You can also try this docker file, or use this repo: [Gem Forge Docker](https://github.com/PolyArch/gem-forge-docker).
 ```
